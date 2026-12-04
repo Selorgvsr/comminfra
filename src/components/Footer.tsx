@@ -12,6 +12,9 @@ const Footer = () => {
     label: "Business Revenue Model",
     path: "/business-model"
   }, {
+    label: "Solar",
+    path: "/solar"
+  }, {
     label: "Land Asset",
     path: "/land-assets"
   }, {

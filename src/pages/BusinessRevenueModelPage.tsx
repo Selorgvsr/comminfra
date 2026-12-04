@@ -50,54 +50,30 @@ const BusinessRevenueModelPage = () => {
   const sustainabilityStreams = [{
     icon: Sun,
     title: "Solar Power Generation",
-    description: "On-site energy production",
-    metrics: "₹2.5L/month avg",
-    impact: "1,200 MW generated annually"
+    description: "On-site energy production"
   }, {
     icon: Recycle,
     title: "Carbon Credit Monetization",
-    description: "ESG-aligned income from green infrastructure",
-    metrics: "₹8.5L/year",
-    impact: "500 tons CO2 offset"
+    description: "ESG-aligned income from green infrastructure"
   }];
   const advancedRevenue = [{
     icon: Brain,
     title: "Smart Building Services",
     description: "AI, IoT, BMS optimization services",
-    metrics: "₹15L setup + ₹3L/month",
     features: ["Energy optimization", "Predictive maintenance", "Tenant analytics"],
     image: modernCommercialBuilding
   }, {
     icon: PieChart,
     title: "REIT-Compatible Rental Yield",
     description: "Institutional-grade investment packaging",
-    metrics: "8-12% annual yield",
     features: ["Professional management", "Quarterly distributions", "Tax efficiency"],
     image: reitYieldDashboard
   }, {
     icon: HandshakeIcon,
     title: "Joint Development Partnerships",
     description: "Asset enhancement collaborations",
-    metrics: "20-30% profit sharing",
     features: ["Risk sharing", "Expertise leverage", "Market expansion"],
     image: jointDevelopmentPartnership
-  }];
-  const revenueMetrics = [{
-    label: "Total Portfolio Value",
-    value: "₹450 Cr",
-    growth: "+18%"
-  }, {
-    label: "Annual Revenue",
-    value: "₹85 Cr",
-    growth: "+22%"
-  }, {
-    label: "Average ROI",
-    value: "14.2%",
-    growth: "+3.1%"
-  }, {
-    label: "ESG Revenue Share",
-    value: "12%",
-    growth: "+85%"
   }];
   const faqs = [{
     question: "How is solar revenue calculated?",
@@ -335,16 +311,7 @@ const BusinessRevenueModelPage = () => {
                     </div>
                   </div>
                 </CardHeader>
-                <CardContent className="space-y-4">
-                  <div className="flex justify-between items-center p-3 bg-green-50 dark:bg-green-950/20 rounded-lg">
-                    <span className="text-sm font-medium">Revenue:</span>
-                    <span className="text-lg font-bold text-green-600">{stream.metrics}</span>
-                  </div>
-                  <div className="flex justify-between items-center p-3 bg-blue-50 dark:bg-blue-950/20 rounded-lg">
-                    <span className="text-sm font-medium">ESG Impact:</span>
-                    <span className="text-sm font-semibold text-blue-600">{stream.impact}</span>
-                  </div>
-                </CardContent>
+                <CardContent />
               </Card>)}
           </div>
         </div>
@@ -377,12 +344,7 @@ const BusinessRevenueModelPage = () => {
                   </CardTitle>
                   <CardDescription className="text-muted-foreground">{revenue.description}</CardDescription>
                 </CardHeader>
-                <CardContent className="space-y-4">
-                  <div className="text-center">
-                    <Badge variant="outline" className="text-secondary border-secondary/50 font-semibold">
-                      {revenue.metrics}
-                    </Badge>
-                  </div>
+                <CardContent>
                   <ul className="space-y-2">
                     {revenue.features.map((feature, featureIndex) => <li key={featureIndex} className="flex items-center gap-2 text-sm">
                         <Zap className="w-4 h-4 text-yellow-500 flex-shrink-0" />
