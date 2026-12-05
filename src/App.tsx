@@ -16,6 +16,7 @@ import ContactPage from "./pages/ContactPage";
 import SustainabilityPage from "./pages/SustainabilityPage";
 import REITInvestPage from "./pages/REITInvestPage";
 import BusinessRevenueModelPage from "./pages/BusinessRevenueModelPage";
+import SolarPage from "./pages/SolarPage";
 import AboutUsPage from "./pages/AboutUsPage";
 import TermsAndConditionsPage from "./pages/TermsAndConditionsPage";
 import PrivacyPolicyPage from "./pages/PrivacyPolicyPage";
@@ -42,6 +43,7 @@ const App = () => (
             <Route path="/contact" element={<ContactPage />} />
             <Route path="/about" element={<AboutUsPage />} />
             <Route path="/sustainability" element={<SustainabilityPage />} />
+            <Route path="/solar" element={<SolarPage />} />
             <Route path="/business-model" element={<BusinessRevenueModelPage />} />
             <Route path="/manage-asset" element={<div className="container py-20"><h1 className="text-4xl font-bold text-center">Manage Asset Page - Coming Soon</h1></div>} />
             <Route path="/reit-invest" element={<REITInvestPage />} />

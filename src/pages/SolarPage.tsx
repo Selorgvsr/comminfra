@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import solarPowerBuilding from "@/assets/solar-power-building.jpg";
 import rooftopSolarBuilding from "@/assets/rooftop-solar-building.jpg";
-import solarSmartMeter from "@/assets/solar-smart-meter.jpg";
+import indiaCommercialSolar from "@/assets/india-commercial-evening-solar.jpg";
 
 const buildingProjects = [{
   title: "City Center Mall",
@@ -25,8 +25,8 @@ const buildingProjects = [{
   title: "Tech Campus Rooftop",
   location: "Jaipur, Rajasthan",
   description: "Solar power for a technology campus’s lighting, cooling and IT needs.",
-  image: solarSmartMeter,
-  imageAlt: "Solar energy monitoring system displaying building power data",
+  image: indiaCommercialSolar,
+  imageAlt: "Commercial building with rooftop solar panels at sunset",
   stats: [{ label: "Capacity", value: "1.5 MW" }, { label: "Annual output", value: "2.3M kWh/yr" }]
 }];
 

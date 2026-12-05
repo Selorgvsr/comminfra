@@ -311,7 +311,6 @@ const BusinessRevenueModelPage = () => {
                     </div>
                   </div>
                 </CardHeader>
-                <CardContent />
               </Card>)}
           </div>
         </div>
